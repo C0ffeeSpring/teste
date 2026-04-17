@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    @font-face {
+  font-family: 'MinhaFonte';
+  src: url(heyam/Heyam.ttf) format(truetype);
+}
+
+h1 {
+  font-family: 'MinhaFonte', sans-serif;
+}
+
+    #css{
+        scrollbar-color: rgb(182, 38, 38);
+        background-color: "cor";
+    }
+    #perfil{
+     
+        
+    }
+    #curri{
+        
+    }
+    
+</style>]
+<script>
+    
+</script>
+<body>
+    <section id="cor">
+    <input type="color" id="Cor" value="#ffffff">
+    </section>
+    <img id="perfil" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlkKG0nAyY8F_jWnfYO3mKbyprP_jlMwpv_w&s">
+    <h1 id="curri" >Curriculo Del Maca </h1>
+</body>
+</html>
